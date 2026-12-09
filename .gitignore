@@ -1,0 +1,36 @@
+# Secrets & environment — never commit these
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*_key
+*_secret
+id_rsa*
+credentials*
+secrets.*
+
+# Personal data files (local-only by default; move deliberately or gitignore extras)
+data/private/
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Common build/tooling output (agent: add more as the chosen stack needs)
+node_modules/
+dist/
+build/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.cache/
+.next/
+out/
+
+# Logs & databases
+*.log
+*.sqlite
+*.sqlite3
+*.db

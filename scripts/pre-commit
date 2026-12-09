@@ -1,0 +1,8 @@
+#!/bin/sh
+# vibe-starter pre-commit guard: blocks secrets/PII from entering history.
+# Installed by bootstrap: cp scripts/pre-commit .git/hooks/pre-commit && chmod +x
+if command -v python3 >/dev/null 2>&1; then
+  exec python3 "$(git rev-parse --show-toplevel)/scripts/secret-scan.py" --staged
+fi
+echo "warning: secret scan skipped — python3 not found (protection OFF; see docs/SAFETY.md)" >&2
+exit 0
