@@ -13,7 +13,7 @@ information along the way.
 ## Start (3 steps)
 
 1. **Get this folder onto your computer.** Easiest: tell your agent
-   *"Clone https://github.com/YOUR_NAME/vibe-starter and help me start a project."*
+   *"Clone https://github.com/ddai85/vibe-starter and help me start a project."*
    If that's stuck, download the green **Code → Download ZIP** button on GitHub,
    unzip it, and open the folder in your agent.
 2. **Open the folder with your coding agent** (Claude Code, Codex, Cursor, Copilot,
