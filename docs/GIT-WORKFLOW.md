@@ -20,6 +20,12 @@ Plain English, what changed and why, no jargon:
 
 ## Hard rules
 
+- **Check the project's git mode (`SETUP.md` → `Git mode`) before merging anything.**
+  In **gated** mode: never merge to `main` and never push directly to `main`. Finish work
+  on a feature branch, push it, open a pull request, and tell the user in one plain
+  sentence that it's waiting for them; they press the merge button. (If they explicitly
+  say "you merge it", do it once, out loud, and return to gating.) In **automatic** mode
+  the rhythm below applies unchanged.
 - The secret/PII guard must pass — never `--no-verify`, never disable the hook to get
   a commit through.
 - No history rewriting (amend/rebase/force-push) **except** the sanctioned remediation
