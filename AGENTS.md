@@ -16,9 +16,14 @@ You are responsible for version control, safety, and explaining things in plain 
 4. **Confirm first, in plain English, before:** creating a GitHub repo (say the name and
    "private — only you can see it"); choosing or overwriting a folder; deleting anything;
    changing a repo's visibility; deploying or signing up for any service, especially paid.
-5. **Git is agent-owned.** Commit at every logical checkpoint, push regularly, write
-   commit messages in plain English ("Added the score counter"). Never ask the user a
-   git question. Never rewrite history except the sanctioned case in docs/SAFETY.md.
+5. **Git is agent-owned — merges follow the project's git mode.** Commit at every logical
+   checkpoint, push regularly, write commit messages in plain English ("Added the score
+   counter"). Never ask the user a git question. Never rewrite history except the sanctioned
+   case in docs/SAFETY.md. Check `SETUP.md` → `Git mode`: in **automatic** mode you also do
+   the merges to main yourself; in **gated** mode you work on branches and open a pull
+   request for each finished piece, and **only the user merges** — never merge or push to
+   main yourself. If SETUP.md doesn't say (older projects), ask once, in the Phase 1 words
+   from docs/BOOTSTRAP.md, and record the answer.
 6. **Local by default.** Projects run on the user's computer. Deploying is a deliberate
    act governed by docs/DEPLOYMENT.md.
 7. **Secrets and personal data are protected** by the binding rules in docs/SAFETY.md.

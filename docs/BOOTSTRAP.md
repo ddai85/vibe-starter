@@ -19,6 +19,17 @@ Ask, one at a time:
 3. **Where it should live** — suggest `~/Projects/<name>`; accept any path. Check the
    folder doesn't already exist. If the parent (`~/Projects`) doesn't exist, say you'll
    create it and do so.
+4. **How finished work should land** — ask in plain English:
+
+   > "Two ways your coding agent can finish work: **(A) Automatic** — it saves, backs up,
+   > and folds everything into the main copy itself; you never touch git. **(B) With your
+   > approval** — it still saves and backs up, but each finished piece waits as a
+   > 'pull request' (a proposal on GitHub), and **you** press the merge button whenever
+   > you feel it's ready. Which do you prefer?"
+
+   Offer **A** if they have no opinion — it's the simplest. Record the answer; it's binding
+   for the whole project (write it into `SETUP.md`, and it governs rule 5 of `AGENTS.md`).
+   A user can switch modes later just by asking ("from now on, let me approve merges").
 
 Then confirm in one plain sentence and wait for yes:
 > "I'll create **recipe-box** — a place to keep track of family recipes — in
@@ -123,6 +134,7 @@ Location: <absolute path>
 Remote: <github url> (private, verified <date>)
 Safety scan at commit: <active | OFF — python3 missing>
 GitHub account: <login>
+Git mode: <automatic | gated (user approves pull requests)>
 ```
 
 Then show the user, in this spirit (plain words, every line true):
@@ -132,6 +144,8 @@ Then show the user, in this spirit (plain words, every line true):
 > - It's backed up on GitHub, **private — only you can see it**.
 > - You're signed in as **<login>**, and your real email stays hidden.
 > - I'll save and back up your work automatically from now on — you never have to.
+> - How finished work lands: **<automatic — I fold it into the main copy | gated — each
+>   piece waits as a pull request on GitHub and you press merge when you're happy>**.
 >
 > What would you like to build first?
 
