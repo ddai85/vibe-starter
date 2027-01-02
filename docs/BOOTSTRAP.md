@@ -27,6 +27,14 @@ Ask, one at a time:
    > 'pull request' (a proposal on GitHub), and **you** press the merge button whenever
    > you feel it's ready. Which do you prefer?"
 
+   **This question must always travel with its own explanation.** The quote above is the
+   *minimum* wording — send it whole, letters and descriptions in the same message. Never
+   ask a bare "A or B?", "which mode?", or "automatic or gated?" — the letters mean nothing
+   on their own, and the user has likely forgotten the context by then (setup chats are
+   long). If the user answers with confusion ("A or B what?", "what are the options?"),
+   re-send the full quote from scratch — not just the letters again. A bare letter *from
+   the user* is a fine answer; a bare letter from *you* is not a question.
+
    Offer **A** if they have no opinion — it's the simplest. Record the answer; it's binding
    for the whole project (write it into `SETUP.md`, and it governs rule 5 of `AGENTS.md`).
    A user can switch modes later just by asking ("from now on, let me approve merges").
